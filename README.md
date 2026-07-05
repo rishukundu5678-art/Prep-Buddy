@@ -153,6 +153,7 @@ A full-stack placement preparation platform that helps engineering students trac
 ## 👨‍💻 Author
 
 **Rishu Kundu**
+<br>
 B.Tech – Computer Science Engineering
 
 📧 Email: rishukundu5678@gmail.com
